@@ -1,1 +1,1 @@
-console.log("Application Started Successfully");
+console.log("Bug Fixed: Application Started Successfully");
